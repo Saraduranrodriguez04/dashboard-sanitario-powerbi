@@ -1,0 +1,978 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Ingresos\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "es-ES",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "f13a8992-bd8f-4c06-9b87-44038700b590",
+        "fromColumn": "Fecha_Ingreso",
+        "fromTable": "Ingresos",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_6c70aa02-55a7-48a7-978d-cc42d67e5036"
+      },
+      {
+        "name": "b6098df2-00f1-4a27-b864-1e93cacb431d",
+        "fromColumn": "Fecha_Alta",
+        "fromTable": "Ingresos",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_af274dda-07d3-4a72-b23e-d7ac70e06582"
+      }
+    ],
+    "sourceQueryCulture": "es-ES",
+    "tables": [
+      {
+        "name": "Ingresos",
+        "columns": [
+          {
+            "name": "ID_Ingreso",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "1fc3e06d-d2f8-4b9a-b850-e9075da92661",
+            "sourceColumn": "ID_Ingreso",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fecha_Ingreso",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              },
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "dd/mm/yyyy",
+            "lineageTag": "1a1e1019-d927-4cf1-9d91-bc02fe68bc8f",
+            "sourceColumn": "Fecha_Ingreso",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Jerarquía de fechas",
+                  "table": "LocalDateTable_6c70aa02-55a7-48a7-978d-cc42d67e5036"
+                },
+                "isDefault": true,
+                "relationship": "f13a8992-bd8f-4c06-9b87-44038700b590"
+              }
+            ]
+          },
+          {
+            "name": "Fecha_Alta",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              },
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "dd/mm/yyyy",
+            "lineageTag": "f7ced7a2-2127-440a-99e9-836d4f08f8b0",
+            "sourceColumn": "Fecha_Alta",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Jerarquía de fechas",
+                  "table": "LocalDateTable_af274dda-07d3-4a72-b23e-d7ac70e06582"
+                },
+                "isDefault": true,
+                "relationship": "b6098df2-00f1-4a27-b864-1e93cacb431d"
+              }
+            ]
+          },
+          {
+            "name": "Hospital",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "41d14265-2e42-4b1c-9083-943b95d67af7",
+            "sourceColumn": "Hospital",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Provincia",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "b1ab7503-417c-4c38-ad8c-7898fefe4bfa",
+            "sourceColumn": "Provincia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Servicio",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "12f262e9-4566-459e-b2f6-3dd9a8690252",
+            "sourceColumn": "Servicio",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Diagnostico",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "79036a77-b86a-4230-94e6-f2720ac327f7",
+            "sourceColumn": "Diagnostico",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Sexo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "0e62257d-af91-45e4-b539-1810111d786c",
+            "sourceColumn": "Sexo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Edad",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "ab5b1b20-f1b5-49a9-8c89-a9320a93a79d",
+            "sourceColumn": "Edad",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Grupo_Edad",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "bbb25fea-4ff2-415d-a7a6-c97827a0c501",
+            "sourceColumn": "Grupo_Edad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Dias_Estancia",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "d34e4f47-e547-4727-8db1-88a1f9a5e591",
+            "sourceColumn": "Dias_Estancia",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Coste_EUR",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "double",
+            "formatString": "#,0.00 €",
+            "lineageTag": "1fc4745d-5c0a-47b3-972e-58034f6a1ed8",
+            "sourceColumn": "Coste_EUR",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Reingreso_30d",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "756cc9e6-a5b0-4a6b-b58e-7c1e74dbb5cc",
+            "sourceColumn": "Reingreso_30d",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Satisfaccion",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "ee402ee5-f5c8-4985-bd5a-fba71f541d94",
+            "sourceColumn": "Satisfaccion",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Mes",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "f2a94d71-8b27-4391-a01c-92f62a094c96",
+            "sourceColumn": "Mes",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Año",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "667cfde9-f4a9-402e-b2e2-6adbfe1bab92",
+            "sourceColumn": "Año",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "144e87f0-906a-402b-a993-4790880bebfa",
+        "measures": [
+          {
+            "name": "Total Ingresos",
+            "expression": "COUNTROWS(Ingresos)",
+            "formatString": "#,0",
+            "lineageTag": "7d389830-c659-4b28-9c05-c1fedc3451c4"
+          },
+          {
+            "name": "Estancia Media (días)",
+            "expression": "AVERAGE(Ingresos[Dias_Estancia])",
+            "formatString": "0.0",
+            "lineageTag": "b515ec1c-5648-40d9-bc2f-adc3b0c7fc13"
+          },
+          {
+            "name": "Coste Total",
+            "expression": "SUM(Ingresos[Coste_EUR])",
+            "formatString": "#,0 €",
+            "lineageTag": "a022388a-4ff5-49ff-ac34-782362b1a106"
+          },
+          {
+            "name": "Coste Total (M€)",
+            "expression": "DIVIDE(SUM(Ingresos[Coste_EUR]),1000000)",
+            "formatString": "0.00 \"M€\"",
+            "lineageTag": "f5ae900c-19b1-40f3-b13f-522f5f7f6706"
+          },
+          {
+            "name": "Coste Medio por Ingreso",
+            "expression": "DIVIDE([Coste Total],[Total Ingresos])",
+            "formatString": "#,0 €",
+            "lineageTag": "a08ae1b2-5755-4184-8d45-ec7917cefb13"
+          },
+          {
+            "name": "Tasa Reingreso 30d",
+            "expression": "DIVIDE(CALCULATE(COUNTROWS(Ingresos),Ingresos[Reingreso_30d]=\"Sí\"),COUNTROWS(Ingresos))",
+            "formatString": "0.0%",
+            "lineageTag": "d375af92-5049-49c2-b12a-5ad95d66c7dc"
+          },
+          {
+            "name": "Satisfacción Media",
+            "expression": "AVERAGE(Ingresos[Satisfaccion])",
+            "formatString": "0.00 \"/ 5\"",
+            "lineageTag": "de7dda6b-2a9f-4df1-8f7a-73e714b8b06e"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Ingresos",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(\"C:\\Users\\HP\\OneDrive\\Documentos\\Dashboard Sanitario PowerBI\\Ingresos_Hospitalarios_Andalucia.csv\"),[Delimiter=\",\", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"ID_Ingreso\", type text},{\"Fecha_Ingreso\", type date},{\"Fecha_Alta\", type date},{\"Hospital\", type text},{\"Provincia\", type text},{\"Servicio\", type text},{\"Diagnostico\", type text},{\"Sexo\", type text},{\"Edad\", Int64.Type},{\"Grupo_Edad\", type text},{\"Dias_Estancia\", Int64.Type},{\"Coste_EUR\", type number},{\"Reingreso_30d\", type text},{\"Satisfaccion\", Int64.Type}}, \"en-US\"),",
+                "    Mes = Table.AddColumn(Tipos, \"Mes\", each Date.ToText([Fecha_Ingreso], \"yyyy-MM\"), type text),",
+                "    Anio = Table.AddColumn(Mes, \"Año\", each Date.Year([Fecha_Ingreso]), Int64.Type)",
+                "in",
+                "    Anio"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DateTableTemplate_426397a0-2fa7-41a5-8f87-e8ab355fcb94",
+        "annotations": [
+          {
+            "name": "__PBI_TemplateDateTable",
+            "value": "true"
+          },
+          {
+            "name": "DefaultItem",
+            "value": "DateHierarchy"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "d91e4dc8-3449-4846-a5cf-304b585066b1",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Año",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "8b508313-8886-4600-aa3f-b5a653092de4",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "NroMes",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "bf6e58bf-2edf-4d29-ac23-c9b7b9c844af",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Mes",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "b1d3fd5c-c007-4153-b845-2fa3ec5e41e1",
+            "sortByColumn": "NroMes",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "NroTrimestre",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([NroMes] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "b88bdc6c-12e0-4bb4-8758-95769429b650",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Trimestre",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Trim. \" & [NroTrimestre]",
+            "isHidden": true,
+            "lineageTag": "00b128cf-5caa-48c5-94e1-590da85b51f2",
+            "sortByColumn": "NroTrimestre",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Día",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "e511bb16-0e3c-4f45-9d6c-7913e39e91a3",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Jerarquía de fechas",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Año",
+                "column": "Año",
+                "lineageTag": "1f4d0086-ee16-4a78-88af-826709a1b820",
+                "ordinal": 0
+              },
+              {
+                "name": "Trimestre",
+                "column": "Trimestre",
+                "lineageTag": "8bc59fd5-9075-4fbb-9cac-79aaabbd3cca",
+                "ordinal": 1
+              },
+              {
+                "name": "Mes",
+                "column": "Mes",
+                "lineageTag": "3f8bff3f-d112-4c8e-8e88-2802b51c64c6",
+                "ordinal": 2
+              },
+              {
+                "name": "Día",
+                "column": "Día",
+                "lineageTag": "854f3536-e45e-4866-8bc8-f8ca76c6b914",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "4a27f7a3-b48d-442a-98f2-833959fb9824"
+          }
+        ],
+        "isHidden": true,
+        "isPrivate": true,
+        "lineageTag": "f680280c-a754-4701-8345-d9ab331a3817",
+        "partitions": [
+          {
+            "name": "DateTableTemplate_426397a0-2fa7-41a5-8f87-e8ab355fcb94",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(2015,1,1), Date(2015,1,1))",
+              "type": "calculated"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LocalDateTable_6c70aa02-55a7-48a7-978d-cc42d67e5036",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "d1dd8a32-df8b-4822-a120-2ca85623e174",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Año",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "8b4d0890-ffab-426d-94e1-f7d787936302",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "NroMes",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "5bf43e6e-d7e4-4ff0-99a5-f6eef739b7ac",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Mes",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "c73d8cbd-84f0-4bca-8029-e48745022777",
+            "sortByColumn": "NroMes",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "NroTrimestre",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([NroMes] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "38c3d3c5-8b1c-4bb3-b6cc-a13549337c82",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Trimestre",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Trim. \" & [NroTrimestre]",
+            "isHidden": true,
+            "lineageTag": "79df8c05-827b-408b-bfb0-971a78ac6892",
+            "sortByColumn": "NroTrimestre",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Día",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "090fae99-55c1-4f8b-a959-a69da18b79bc",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Jerarquía de fechas",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Año",
+                "column": "Año",
+                "lineageTag": "1c000487-8642-497b-bc22-f45c8b7e4ff9",
+                "ordinal": 0
+              },
+              {
+                "name": "Trimestre",
+                "column": "Trimestre",
+                "lineageTag": "a2c24f54-93de-46a5-9eef-e33bd951baef",
+                "ordinal": 1
+              },
+              {
+                "name": "Mes",
+                "column": "Mes",
+                "lineageTag": "ca42b83c-8fc0-4969-87ca-dd76b293f86a",
+                "ordinal": 2
+              },
+              {
+                "name": "Día",
+                "column": "Día",
+                "lineageTag": "db513ca5-ea7a-462b-a3f2-499ed8d9fe17",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "d8cf845d-c8b5-45f2-9833-447e6114acb4"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "72e5331c-1e57-4031-860c-fc9d8e69bb95",
+        "partitions": [
+          {
+            "name": "LocalDateTable_6c70aa02-55a7-48a7-978d-cc42d67e5036",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('Ingresos'[Fecha_Ingreso])), 1, 1), Date(Year(MAX('Ingresos'[Fecha_Ingreso])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      },
+      {
+        "name": "LocalDateTable_af274dda-07d3-4a72-b23e-d7ac70e06582",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "b1d50f97-1302-4d8c-b2c4-3be379c7796f",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Año",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "b6c9259b-c49b-473e-8345-8d454705902e",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "NroMes",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "d12fa98c-58c1-4962-91b1-c24c235d1253",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Mes",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "134ff4fe-4658-4d18-b4ce-a72ed9920d33",
+            "sortByColumn": "NroMes",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "NroTrimestre",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([NroMes] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "0b9f99d4-94c0-4230-83ef-0439996ddcbb",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Trimestre",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Trim. \" & [NroTrimestre]",
+            "isHidden": true,
+            "lineageTag": "7a693241-6445-4d0d-a26e-fae56c35d0ab",
+            "sortByColumn": "NroTrimestre",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Día",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "f806ebda-b08d-462c-8f4e-c3578d673355",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Jerarquía de fechas",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Año",
+                "column": "Año",
+                "lineageTag": "9b4d8edb-65b7-450b-8885-7e4a59e90bc3",
+                "ordinal": 0
+              },
+              {
+                "name": "Trimestre",
+                "column": "Trimestre",
+                "lineageTag": "77dfe185-6d33-47f6-ad37-740c340f801a",
+                "ordinal": 1
+              },
+              {
+                "name": "Mes",
+                "column": "Mes",
+                "lineageTag": "83cc9c97-a434-4f53-a181-4792a36db0bb",
+                "ordinal": 2
+              },
+              {
+                "name": "Día",
+                "column": "Día",
+                "lineageTag": "ca4dcd20-74e9-41e3-9870-66a48a30d7e0",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "03e658bc-1aeb-49df-9c70-9d6aa1afecc5"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "91d88d92-e456-4f55-af7e-0a998f1feccc",
+        "partitions": [
+          {
+            "name": "LocalDateTable_af274dda-07d3-4a72-b23e-d7ac70e06582",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('Ingresos'[Fecha_Alta])), 1, 1), Date(Year(MAX('Ingresos'[Fecha_Alta])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
+      }
+    ]
+  }
+}
