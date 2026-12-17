@@ -2,8 +2,6 @@
 
 Dashboard interactivo en **Power BI Desktop** que analiza la actividad hospitalaria de 6 hospitales públicos andaluces durante 2025–2026.
 
-> ⚠️ Los datos son **ficticios**, generados para este proyecto de portfolio. No corresponden a pacientes ni hospitales reales.
-
 ![Dashboard](dashboard.png)
 
 ## Indicadores
